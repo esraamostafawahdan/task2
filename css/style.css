@@ -1,0 +1,92 @@
+body{
+    margin: 0;
+}
+.heading{
+    padding: 50px;
+    text-align: center;
+   background-image: url(../img/bg-header-desktop.png);
+   background-position: center;
+   background-size: cover;
+   margin-top: 0;
+   
+}
+h1,h2,h3{
+    color:#4c5157 ;
+    text-align: center;
+   }
+ p{
+    
+    color:#d1cfcf ;
+    text-align: center;
+  
+    
+}
+button{
+    padding: 10px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background-color:#25b9a4;
+    color:whitesmoke ;
+    margin-left: 10px;
+    margin-top: 30px;
+}
+.spectial{
+    background-color: #6173ff;
+}
+
+.sec1,.sec2{
+    text-align: center;
+    padding: 30px;
+}
+.header{
+  padding: 50px; 
+}
+.image ,.caption {
+    float: left;
+    width: 45%;
+}
+.image img{
+    width: 100%;
+}
+.clear{
+    clear: both;
+}
+.item{
+    margin: 10px 0;
+    padding: 10px 140px;
+}
+.container{
+    /* width: 75%; */
+    text-align: center;
+    padding:0 50px;
+    margin: auto;
+
+}
+.itemm{
+    float: left;
+    width: 400px;
+}
+.sty{
+    margin: 0px 80px;
+}
+.inner{
+    float: left;
+    margin: 0 60px;
+}
+.cap{
+    padding: 40px 30px;
+}
+section{
+    margin-top: 20px;
+    text-align: center;
+}
+.item2{
+    float: left; padding: 20px;
+    margin:0 80px ;
+    
+}
+footer{
+    background-color: #b6b6b8;
+    margin-top: 40px;
+}
+
